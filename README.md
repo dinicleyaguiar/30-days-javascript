@@ -1,0 +1,42 @@
+# 30 Days of JavaScript
+
+Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fundamentos e avançando gradualmente para exercícios mais completos.
+
+## Progresso
+
+| Dia | Tema | Nível | Status |
+| ---: | --- | --- | --- |
+| 01 | Variáveis let e const | iniciante | Concluído |
+| 02 | Tipos primitivos | iniciante | Pendente |
+| 03 | Operadores | iniciante | Pendente |
+| 04 | Condicionais | iniciante | Pendente |
+| 05 | Loops | iniciante | Pendente |
+| 06 | Arrays | iniciante | Pendente |
+| 07 | Objetos | iniciante | Pendente |
+| 08 | Funções | iniciante | Pendente |
+| 09 | Arrow functions | iniciante | Pendente |
+| 10 | Revisão prática do nível iniciante | iniciante | Pendente |
+| 11 | Métodos de array | intermediário | Pendente |
+| 12 | Desestruturação | intermediário | Pendente |
+| 13 | Spread e rest | intermediário | Pendente |
+| 14 | Modules ES | intermediário | Pendente |
+| 15 | Promises | intermediário | Pendente |
+| 16 | Async e await | intermediário | Pendente |
+| 17 | Fetch API | intermediário | Pendente |
+| 18 | Manipulação do DOM | intermediário | Pendente |
+| 19 | Eventos | intermediário | Pendente |
+| 20 | Mini projeto intermediário | intermediário | Pendente |
+| 21 | Classes | avançado | Pendente |
+| 22 | Closures | avançado | Pendente |
+| 23 | Higher-order functions | avançado | Pendente |
+| 24 | Event loop | avançado | Pendente |
+| 25 | Tratamento de erros | avançado | Pendente |
+| 26 | LocalStorage | avançado | Pendente |
+| 27 | Web APIs | avançado | Pendente |
+| 28 | Padrões de organização | avançado | Pendente |
+| 29 | Testes básicos | avançado | Pendente |
+| 30 | Projeto final JavaScript | avançado | Pendente |
+
+## Organização
+
+Cada diretório `day-XX` reúne o código e as notas do exercício daquele dia.
