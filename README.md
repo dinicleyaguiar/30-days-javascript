@@ -7,7 +7,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | Dia | Tema | Nível | Status |
 | ---: | --- | --- | --- |
 | 01 | Variáveis let e const | iniciante | Concluído |
-| 02 | Tipos primitivos | iniciante | Pendente |
+| 02 | Tipos Primitivos em JavaScript | iniciante | Concluído |
 | 03 | Operadores | iniciante | Pendente |
 | 04 | Condicionais | iniciante | Pendente |
 | 05 | Loops | iniciante | Pendente |
