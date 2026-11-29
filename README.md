@@ -8,7 +8,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | ---: | --- | --- | --- |
 | 01 | Variáveis let e const | iniciante | Concluído |
 | 02 | Tipos Primitivos em JavaScript | iniciante | Concluído |
-| 03 | Operadores | iniciante | Pendente |
+| 03 | Day 03: Exercício com operadores aritméticos e de comparação | iniciante | Concluído |
 | 04 | Condicionais | iniciante | Pendente |
 | 05 | Loops | iniciante | Pendente |
 | 06 | Arrays | iniciante | Pendente |
