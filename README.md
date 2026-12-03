@@ -12,7 +12,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 04 | Day 04: Verificação de Número Aleatório | iniciante | Concluído |
 | 05 | Day 05: Exercício com loops para imprimir um triângulo de asteriscos | iniciante | Concluído |
 | 06 | Manipulação de Arrays | iniciante | Concluído |
-| 07 | Objetos | iniciante | Pendente |
+| 07 | Day 07: Introdução a objetos em JavaScript | iniciante | Concluído |
 | 08 | Funções | iniciante | Pendente |
 | 09 | Arrow functions | iniciante | Pendente |
 | 10 | Revisão prática do nível iniciante | iniciante | Pendente |
