@@ -14,7 +14,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 06 | Manipulação de Arrays | iniciante | Concluído |
 | 07 | Day 07: Introdução a objetos em JavaScript | iniciante | Concluído |
 | 08 | Day 08: Funções em JavaScript | iniciante | Concluído |
-| 09 | Arrow functions | iniciante | Pendente |
+| 09 | Day 09: Arrow Functions | iniciante | Concluído |
 | 10 | Revisão prática do nível iniciante | iniciante | Pendente |
 | 11 | Métodos de array | intermediário | Pendente |
 | 12 | Desestruturação | intermediário | Pendente |
