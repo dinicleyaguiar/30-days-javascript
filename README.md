@@ -17,7 +17,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 09 | Day 09: Arrow Functions | iniciante | Concluído |
 | 10 | Day 10: Quiz de Conhecimento Básico | iniciante | Concluído |
 | 11 | Day 11: Métodos de Array - Soma de Números Pares | intermediário | Concluído |
-| 12 | Desestruturação | intermediário | Pendente |
+| 12 | Day 12: Destruturação em funções | intermediário | Concluído |
 | 13 | Spread e rest | intermediário | Pendente |
 | 14 | Modules ES | intermediário | Pendente |
 | 15 | Promises | intermediário | Pendente |
