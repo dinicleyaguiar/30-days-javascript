@@ -19,7 +19,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 11 | Day 11: Métodos de Array - Soma de Números Pares | intermediário | Concluído |
 | 12 | Day 12: Destruturação em funções | intermediário | Concluído |
 | 13 | Day 13: Spread e Rest | intermediário | Concluído |
-| 14 | Modules ES | intermediário | Pendente |
+| 14 | Day 14: ES Modules - Calculator with multiple exported functions | intermediário | Concluído |
 | 15 | Promises | intermediário | Pendente |
 | 16 | Async e await | intermediário | Pendente |
 | 17 | Fetch API | intermediário | Pendente |
