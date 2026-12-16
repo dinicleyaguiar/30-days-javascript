@@ -21,7 +21,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 13 | Day 13: Spread e Rest | intermediário | Concluído |
 | 14 | Day 14: ES Modules - Calculator with multiple exported functions | intermediário | Concluído |
 | 15 | Day 15: Trabalhando com Promises | intermediário | Concluído |
-| 16 | Async e await | intermediário | Pendente |
+| 16 | Day 16: Exercício com Async/Await para simulação de chamadas assíncronas | intermediário | Concluído |
 | 17 | Fetch API | intermediário | Pendente |
 | 18 | Manipulação do DOM | intermediário | Pendente |
 | 19 | Eventos | intermediário | Pendente |
