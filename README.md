@@ -22,7 +22,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 14 | Day 14: ES Modules - Calculator with multiple exported functions | intermediário | Concluído |
 | 15 | Day 15: Trabalhando com Promises | intermediário | Concluído |
 | 16 | Day 16: Exercício com Async/Await para simulação de chamadas assíncronas | intermediário | Concluído |
-| 17 | Fetch API | intermediário | Pendente |
+| 17 | Day 17: Fetch API para buscar dados de uma API externa | intermediário | Concluído |
 | 18 | Manipulação do DOM | intermediário | Pendente |
 | 19 | Eventos | intermediário | Pendente |
 | 20 | Mini projeto intermediário | intermediário | Pendente |
