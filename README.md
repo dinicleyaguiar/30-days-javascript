@@ -24,7 +24,7 @@ Uma trilha prática de 30 dias para evoluir em JavaScript, começando pelos fund
 | 16 | Day 16: Exercício com Async/Await para simulação de chamadas assíncronas | intermediário | Concluído |
 | 17 | Day 17: Fetch API para buscar dados de uma API externa | intermediário | Concluído |
 | 18 | Day 18: Manipulação do DOM - Lista de Tarefas | intermediário | Concluído |
-| 19 | Eventos | intermediário | Pendente |
+| 19 | Day 19: Eventos no DOM | intermediário | Concluído |
 | 20 | Mini projeto intermediário | intermediário | Pendente |
 | 21 | Classes | avançado | Pendente |
 | 22 | Closures | avançado | Pendente |
